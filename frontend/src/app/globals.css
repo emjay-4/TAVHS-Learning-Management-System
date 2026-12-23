@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --color-brand-50: #eef8f1;
+  --color-brand-100: #d5eedd;
+  --color-brand-200: #addcbd;
+  --color-brand-500: #279357;
+  --color-brand-600: #187643;
+  --color-brand-700: #135f37;
+  --color-brand-800: #114b2e;
+  --color-brand-900: #0d3b25;
+  --color-brand-950: #062215;
+  --color-gold-300: #fbd65b;
+  --color-gold-400: #f5c21b;
+}
+
+body {
+  background: #f6f7f5;
+  color: #17211b;
+}
